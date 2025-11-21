@@ -15,6 +15,6 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>25</maven.compiler.release>
-        <exec.mainClass>ai_2022_0202.osoba_app.OsobaApp</exec.mainClass>
+        <exec.mainClass>ai_2022_0202.person_app.PersonApp</exec.mainClass>
     </properties>
 </project>
